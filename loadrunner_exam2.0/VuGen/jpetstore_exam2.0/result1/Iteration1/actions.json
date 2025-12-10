@@ -1,0 +1,94 @@
+[
+    {
+        "actionName": "Login",
+        "steps": [
+            {
+                "stepId": "STEP1",
+                "stepName": "Url: petstore.octoperf.com",
+                "infFile": "t1.inf",
+                "time": 1765360254573
+            },
+            {
+                "stepId": "STEP2",
+                "stepName": "Url: Enter the Store",
+                "infFile": "t3.inf",
+                "time": 1765360255326
+            },
+            {
+                "stepId": "STEP3",
+                "stepName": "Url: Sign In",
+                "infFile": "t6.inf",
+                "time": 1765360255651
+            },
+            {
+                "stepId": "STEP4",
+                "stepName": "Submit Data: Account.action",
+                "infFile": "t7.inf",
+                "time": 1765360256172
+            },
+            {
+                "stepId": "STEP5",
+                "stepName": "Url: sm_fish.gif",
+                "infFile": "t9.inf",
+                "time": 1765360256421
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "signin",
+                "rawStartTime": 1765360255357,
+                "rawEndTime": 1765360256173,
+                "thinkTime": 0.0,
+                "wastedTime": 0.02683281898498535
+            }
+        ]
+    },
+    {
+        "actionName": "Logout",
+        "steps": [
+            {
+                "stepId": "STEP6",
+                "stepName": "Url: Account.action_2",
+                "infFile": "t10.inf",
+                "time": 1765360256817
+            }
+        ],
+        "transactions": []
+    },
+    {
+        "actionName": "Buyitem",
+        "steps": [
+            {
+                "stepId": "STEP7",
+                "stepName": "Url: Catalog.action",
+                "infFile": "t13.inf",
+                "time": 1765360257109
+            }
+        ],
+        "transactions": []
+    },
+    {
+        "actionName": "addtocart",
+        "steps": [
+            {
+                "stepId": "STEP8",
+                "stepName": "Url: Cart.action",
+                "infFile": "t14.inf",
+                "time": 1765360257363
+            },
+            {
+                "stepId": "STEP9",
+                "stepName": "Url: Cart.action_2",
+                "infFile": "t15.inf",
+                "time": 1765360257569
+            },
+            {
+                "stepId": "STEP10",
+                "stepName": "Url: Proceed to Checkout",
+                "infFile": "t16.inf",
+                "time": 1765360257910
+            }
+        ],
+        "transactions": []
+    }
+]

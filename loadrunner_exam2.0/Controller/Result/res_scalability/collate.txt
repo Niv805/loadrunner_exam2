@@ -1,0 +1,5 @@
+[Diagnostics]
+Status=-1
+[Collate Recovery]
+Scenario=C:\Users\Administrator\Documents\loadrunner_exam2.0\Controller\scenerio\Scenario2_scalability.lrs
+Completed=0

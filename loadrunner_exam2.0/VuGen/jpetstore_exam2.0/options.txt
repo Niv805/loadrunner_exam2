@@ -1,0 +1,9 @@
+-+
+-DCCI
+-D_IDA_XL
+-DWINNT
+-IC:\Users\Administrator\Documents\VuGen\Scripts\jpetstore_exam2.0
+-IC:\Program Files (x86)\Micro Focus\LoadRunner\include
+-ec:\users\administrator\documents\vugen\scripts\jpetstore_exam2.0\\logfile.log
+c:\users\administrator\documents\vugen\scripts\jpetstore_exam2.0\\combined_jpetstore_exam2.0.c
+c:\users\administrator\documents\vugen\scripts\jpetstore_exam2.0\\pre_cci.c
